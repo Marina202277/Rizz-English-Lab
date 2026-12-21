@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#152438">
+<meta name="description" content="Interactive English practice for levels A1–B2.">
+<title>Rizz English Lab</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalog">Skip to activities</a>
+<header class="topbar">
+  <div class="shell header-inner">
+    <a href="#" class="brand" aria-label="Rizz English Lab home"><span class="brandmark">R<span>!</span></span><span>RIZZ <strong>ENGLISH LAB</strong></span></a>
+    <nav aria-label="Main navigation"><a href="#">Home</a><a href="#catalog">Activities</a></nav>
+    <span class="header-note">A1 — B2</span>
+  </div>
+</header>
+<main class="shell">
+  <div id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> YOUR ENGLISH CLASSROOM</p>
+        <h1>Level up<br>your <em>English.</em></h1>
+        <p class="intro">Real practice, instant feedback. Choose a level and build your skills, one activity at a time.</p>
+        <a href="#catalog" class="btn primary">Find an activity <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card word"><span>WORD OF THE DAY</span><b>curiosity</b><small>/ˌkjʊəriˈɒsəti/</small></div>
+        <div class="art-card check"><span class="tick">✓</span><div><b>Nice work!</b><small>Keep going.</small></div></div>
+        <div class="art-card letters">Aa<span> ✳</span></div>
+      </div>
+    </section>
+    <section id="catalog" class="catalog">
+      <div class="heading"><div><p class="eyebrow ink">PRACTICE LIBRARY</p><h2>Explore your skills</h2></div><p>Choose your level and a topic.</p></div>
+      <div class="levels" id="levels" aria-label="Filter by English level"></div>
+      <div class="category-grid" id="categories" aria-label="Filter by skill"></div>
+      <section class="activity-section" id="activity-list" aria-labelledby="activity-heading">
+        <div class="heading activity-heading"><div><h2 id="activity-heading">All activities</h2><p id="activity-count" aria-live="polite"></p></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find an activity" aria-label="Find an activity"></label></div>
+        <div id="activities" class="activities"></div>
+      </section>
+    </section>
+  </div>
+  <section id="lesson" hidden aria-label="Exercise"></section>
+  <noscript><p>Please enable JavaScript to use the interactive exercises.</p></noscript>
+</main>
+<footer class="shell footer"><a href="#" class="footer-brand">RIZZ ENGLISH LAB</a><span>Learn at your own pace. No sign-up required.</span></footer>
+</body>
+</html>
